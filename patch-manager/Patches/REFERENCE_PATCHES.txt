@@ -1,0 +1,8 @@
+Reference BPS files for Wizardry 5 and Wizardry Gold.
+
+These BPS files document the original project deltas and may be used separately
+by a user who owns the corresponding game files. The RC5 Patch Manager does not
+read them at runtime: its compiled changed-byte manifest is the authoritative
+source for patching only the relevant bytes (plus known added suffixes).
+
+No game executables are included in this release.

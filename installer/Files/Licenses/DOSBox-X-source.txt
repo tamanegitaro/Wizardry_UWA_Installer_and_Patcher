@@ -1,0 +1,8 @@
+DOSBox-X 2026.07.02 (GNU GPL version 2 or later)
+
+Upstream project: https://github.com/joncampbell123/dosbox-x
+Corresponding tagged source: https://github.com/joncampbell123/dosbox-x/tree/dosbox-x-v2026.07.02
+Source archive: https://github.com/joncampbell123/dosbox-x/archive/refs/tags/dosbox-x-v2026.07.02.zip
+
+DOSBox-X is third-party free software. This installer does not claim ownership of DOSBox-X.
+For redistribution, the distributor must also satisfy GPL source-availability obligations.

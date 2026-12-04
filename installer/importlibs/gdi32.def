@@ -1,0 +1,9 @@
+LIBRARY GDI32.dll
+EXPORTS
+    BitBlt
+    CreateCompatibleDC
+    DeleteDC
+    DeleteObject
+    GetObjectW
+    SelectObject
+    StretchBlt

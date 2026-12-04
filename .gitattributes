@@ -1,0 +1,12 @@
+# Keep every file byte-for-byte as committed (no CRLF/LF conversion).
+# The tools verify file sizes and hashes of the shipped data (bundle.txt,
+# DOSBox-X configuration files, shaders), so line endings must not change.
+* -text
+*.md   diff
+*.c    diff=cpp
+*.inc  diff=cpp
+*.py   diff=python
+*.cs   diff=csharp
+*.bps  binary
+*.wjf  binary
+*.ico  binary

@@ -1,0 +1,20 @@
+# DOSBox-XとWhereAreWe.exeを同時起動する例です。
+# この内容を、対象ランチャーと同名のConfig\*.confへ記入してください。
+
+[Launch 1]
+Executable=.\DOSBox-X\dosbox-x.exe
+Arguments=-conf ".\Config\Wizardry1_dosbox-x.conf"
+WorkingDirectory=.
+Wait=false
+
+[Launch 2]
+Executable=.\WhereAreWe.exe
+WorkingDirectory=.
+Wait=true
+
+# WhereAreWeを別フォルダーへ置く場合の例:
+# Executable=C:\Wizardry\Wizardry15\WhereAreWe.exe
+# WorkingDirectory=C:\Wizardry\Wizardry15
+#
+# WhereAreWeの終了も待たず、ランチャーをすぐ終了させる場合:
+# Wait=false

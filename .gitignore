@@ -1,0 +1,20 @@
+# Build output
+installer/build/
+installer/src/version_v1.0.6*.s
+patch-manager/build/
+patch-manager/UWA_Patch_Manager_*.exe
+*.obj
+*.res
+*.pdb
+
+# Python
+__pycache__/
+*.pyc
+
+# Never commit game files; third-party binaries (DOSBox-X, WING32.DLL) ship only in the release ZIPs
+*.DSK
+*.dsk
+WING32.DLL
+wgup.exe
+installer/Files/DOSBox-X.zip
+installer/Files/Runtime/*.exe

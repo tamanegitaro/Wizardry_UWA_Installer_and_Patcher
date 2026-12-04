@@ -1,0 +1,27 @@
+THIRD-PARTY SHADER NOTICES
+
+UWA Patch Manager ships three unmodified GLSL shader source files in Patches\Shaders.
+
+CRT-Hyllian
+- Copyright (C) 2011-2016 Hyllian
+- License: MIT-style permission grant, included in shader and LICENSE-MIT-CRT-HYLLIAN.txt
+- Source: https://github.com/joncampbell123/dosbox-x/blob/dosbox-x-v2026.06.02/contrib/glshaders/crt-hyllian.glsl
+
+CRT-Lottes Fast
+- Original shader: Timothy Lottes; RetroArch adaptation credited in source to hunterk
+- License: Unlicense / public-domain dedication, included in shader and LICENSE-UNLICENSE-CRT-LOTTES.txt
+- Source: https://github.com/joncampbell123/dosbox-x/blob/dosbox-x-v2026.06.02/contrib/glshaders/crt-lottes-fast.glsl
+
+CRT-Geom Tweaked
+- Copyright (C) 2010-2012 cgwg, Themaister and DOLLS, plus any upstream contributors identified in source
+- License: GNU GPL version 2 or (at your option) later
+- Source: https://github.com/dosbox-staging/dosbox-shaders/blob/master/crt/crt-geom.tweaked.glsl
+- GPL version 2 full text: LICENSE-GPL-2.0.txt
+- Keep the complete, unmodified .glsl source available alongside the installed filter.
+
+Pirata One font (program icon)
+- Copyright (c) 2012 Rodrigo Fuenzalida, Nicolas Massi, with Reserved Font Name 'Pirata'
+- License: SIL Open Font License 1.1 (PirataOne-OFL.txt)
+- Used only for the "UWA" lettering drawn into the program icon; the font itself is not included in this package.
+
+Keep all shader source headers intact. Include these notices and license texts with both the installer distribution and installed shaders.

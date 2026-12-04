@@ -1,0 +1,58 @@
+Wizardry-Launchers v2.2 Silent Child Exit Hotfix — 2026-11-16
+
+変更内容:
+- Wait=trueで起動された対象EXEが非ゼロの終了コードを返した場合の
+  「エラー終了しました」ダイアログのみを抑止。
+- ランチャーが受け取った終了コードはそのまま返す。後続セクションには進まない。
+- catch(Exception)内のShowErrorは従来通り表示。
+- [Message]セクションによる明示的なダイアログは表示する（変更なし）。
+- Wait=falseに関する処理は変更なし。
+
+EXEの修正:
+- 8ファイルすべて、Launcher.Mainの1件目のShowError呼び出し
+  (IL: call 0x0600000D)を pop; pop; nop; nop; nop に差し替え。
+- 2件目のShowError呼び出し（ランチャー自身の例外通知）は変更なし。
+- サイズ、リソース、アイコン、PEアーキテクチャ、その他のILは変更なし。
+- オリジナルは.NET Framework、PE32、AnyCPU、Windows GUIサブシステム。
+- コンパイラーがない環境での作業のため、実行ファイルは既存EXEのピンポイント修正。
+  ソースは同じ動作をするよう変更済みだが、再コンパイル成果物ではない。
+
+静的検証結果:
+- 8本のEXEの対象IL呼び出しをそれぞれ一箇所のみ差し替え。
+- ランチャー自身のcatch経路のエラーダイアログは維持。
+- ZIPの再解凍、バイト差分検査、SHA-256記録を実施。
+- Windows実機起動テスト未実施。
+
+SHA-256 (Original -> Patched):
+[Wizardry #1 Proving Grounds of the Mad Overlord.exe]
+  IL offset: 0x0000034C; catch: 0x0000039B
+  original: ce9a4412e8a80baee427d7e8882c8767bd32c1fde180d0d94489344722250547
+  patched:  27b8126de64d79a3a5a2e2a375119490ce08922a6dde2228268e9ff7838c2f56
+[Wizardry #2 Knight of Diamonds.exe]
+  IL offset: 0x0000034C; catch: 0x0000039B
+  original: 4f97496413bed23f30a51af29dac5cb8d5a455512661960a0d9f7be39147fda7
+  patched:  700a5643227f22b764b6165c4ec148df2079cd7cde0733b3e4ab0ed4173dd5b9
+[Wizardry #3 Legacy of Llylgamyn.exe]
+  IL offset: 0x0000034C; catch: 0x0000039B
+  original: 3e7bcd636d87b4367097825d1a677758277a8d62b8c9874dc91f604332460fe4
+  patched:  e1fa39e2da1f5e6b2f1010a06576a457ceae382e3091d40a01fe11e915cd8109
+[Wizardry #4 Return of Werdna.exe]
+  IL offset: 0x0000034C; catch: 0x0000039B
+  original: ff25d13cf4a55536552b5a1ea7b5ef796c4596e8ee14e9037dee9f5c910d5a4d
+  patched:  c66d37a158c7d13b7f42f74c453e68660d874de113c485788d93c7b157ce0a9e
+[Wizardry #5 Heart of the Maelstrom.exe]
+  IL offset: 0x0000034C; catch: 0x0000039B
+  original: b884ba0bdef0e227a831ea2a5c73b1d016ba0bf0ae2e7e80ec86025af325ca59
+  patched:  bd1351063c25421e3541537e97158dd2cea2ec96c9852ea1b1760e32ec974768
+[Wizardry #6 Bane of the Cosmicforge.exe]
+  IL offset: 0x0000034C; catch: 0x0000039B
+  original: 4cef0a5c0f2d851a0dcfa40152c92b0fb09a40ab9d55216153f5bbfbfbb71cdd
+  patched:  d6dee9c631ebbf24db90003681a2a8b070035cdd060ad251b8786996ec80a9df
+[Wizardry #7 Crusaders of the Dark Savant.exe]
+  IL offset: 0x0000034C; catch: 0x0000039B
+  original: 3f1fe248fc769832e8f2a8bc4fc4e0455a9e8964364374a05b9ee503d7466597
+  patched:  efcaa9bc63ca3bc0aab09d11555c07cab6ba9a72f9fee18f6199c4a506742b6e
+[Wizardry GOLD.exe]
+  IL offset: 0x0000034C; catch: 0x0000039B
+  original: b94f1fede9e20fc0274a37d6785be53fc8520ab1ba6bb5dc8e1a81e67dbf6515
+  patched:  588098dd9ef037df4347336601a0826d00f4611824e9c192922b7ad1ef0966c3
