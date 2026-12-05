@@ -26,7 +26,6 @@ Both tools come in an English (`.exe`) and a Japanese (`_JP.exe`) edition. The t
 The repository and the release packages were checked so that they contain **no copyrighted material belonging to third parties other than freely licensed or redistributable software** (DOSBox-X, shaders, the WinG runtime and the Pirata One font — see [Third-party components](#third-party-components)):
 
 - ❌ No game executables, disk images, data files, graphics, sound or text from the UWA CD.
-- ❌ No game screenshots.
 - ❌ No Wizardry Gold 1.1b updater (`wgup.exe`) and no *Where Are We?* utility.
 - ✅ Patches are stored only as the **bytes this project changes** (a few dozen bytes per fix, plus new code written for this project). They are useless without your own game files, and every patch verifies the exact original bytes before it changes anything.
 - ✅ The UWA Installer's main window uses the dialog layout and pictures **loaded at run time from the `SETUP.EXE` on your own CD**; none of that artwork is stored in this repository.
@@ -104,7 +103,14 @@ SHA-256: 13a86216ecd8a50043d108cb6e025da129f6d013eae729cd3d7a4a22bd6f7eda
 
 ### Where Are We? (optional)
 
-The third-party *Where Are We?* automapper for Wizardry I–V is not included. If you install it yourself, it can be started together with DOSBox-X from the launcher configuration (see [launcher/README-ja.txt](launcher/README-ja.txt) and `launcher/Examples/`).
+The third-party *Where Are We?* automapper for Wizardry I–V is not included; get it from its own site (<https://www.eskimo.com/~edv/lockscroll/WhereAreWe/>). If you install it yourself, it can be started together with DOSBox-X from the launcher configuration (see [launcher/README-ja.txt](launcher/README-ja.txt) and `launcher/Examples/`).
+
+For *Where Are We?* to follow the games running in DOSBox-X, change these settings in *Where Are We?* (**View → Options**):
+
+| Tab | Setting | Value |
+|---|---|---|
+| **Play** | Aggressively auto-switch | **On** |
+| **DOSBox** | DOSBox memory quick-scan only (check only known memory offsets) | **Off** |
 
 ---
 
