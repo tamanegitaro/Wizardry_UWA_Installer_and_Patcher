@@ -11,7 +11,7 @@ Unofficial, fan-made tools for playing **The Ultimate Wizardry Archives (UWA)** 
 
 Both tools come in an English (`.exe`) and a Japanese (`_JP.exe`) edition. The two editions behave identically; only the on-screen text differs.
 
-<img width="904" height="647" alt="image" src="https://github.com/user-attachments/assets/aed49778-7948-48c1-90ad-bc02afd65b59" />
+<img width="452" height="324" alt="image" src="https://github.com/user-attachments/assets/aed49778-7948-48c1-90ad-bc02afd65b59" />
 
 ---
 
@@ -76,9 +76,9 @@ The UWA Installer replaces the original 1998 setup program, which does not work 
 - Default install folder: `C:\Games\UWA` (administrator rights are requested only if you choose a protected folder, or for Wizardry Gold).
 - Uninstall is available from the same program; save files are treated with care, but **please back up your saves** before reinstalling or uninstalling.
 
-［画像貼り付け箇所:「Install Wizardry」ダイアログ（ゲーム選択・インストール先・オプションのチェックボックスが見える状態）］
+<img width="377" height="246" alt="image" src="https://github.com/user-attachments/assets/e3b6eeb9-9291-4c81-92bf-4592249a0e6a" />
 
-［画像貼り付け箇所:インストール完了後のインストール先フォルダー（ランチャーEXEとDOSBox-X、Configフォルダーが並んでいる様子）］
+<img width="550" height="266" alt="image" src="https://github.com/user-attachments/assets/f1e9638a-657d-4a78-8597-a9d552799659" />
 
 ### How to install
 
@@ -112,7 +112,7 @@ The third-party *Where Are We?* automapper for Wizardry I–V is not included. I
 
 Run the Patch Manager **after** installing the games with UWA Installer. It finds your install folder (default `C:\Games\UWA`, or use **Browse**) and shows one tab per category. Each entry has **Apply**, **Remove** and **Details** buttons.
 
-［画像貼り付け箇所:UWA Patch Manager の「Bug Fix」タブ（各パッチの状態表示とApply/Remove/Detailsボタンが見える状態）］
+<img width="696" height="536" alt="image" src="https://github.com/user-attachments/assets/62d3d58b-07e7-4fba-8949-6c14b0a03e5b" />
 
 ### Bug Fix tab
 
@@ -133,9 +133,10 @@ Every patch checks the exact bytes it is going to change. If your file is not in
 - **CRT filter** (Wizardry I–VII): CRT-Hyllian, CRT-Lottes Fast or CRT-Geom Tweaked (requires OpenGL). Only the `[sdl] output` and `[render] scaler/glshader` lines of the game's DOSBox-X configuration are changed; Remove restores them.
 - **CGA mode** (Wizardry I–V): **Apply** switches DOSBox-X to an emulated CGA video card (`machine = cga`); **Remove** restores the previous value. Not included in Apply All / Remove All.
 
-［画像貼り付け箇所:「Display」タブ（CRTフィルターの選択肢と、CGAモードのApply/Removeボタン）］
+<img width="696" height="536" alt="image" src="https://github.com/user-attachments/assets/b224750f-6bd6-41b3-a529-c94244405c67" />
 
-［画像貼り付け箇所:CRTフィルター適用前と適用後の比較（自分のゲーム画面のスクリーンショット）］
+<img width="322" height="279" alt="image" src="https://github.com/user-attachments/assets/e4f8f4a3-9dff-4d13-84c5-70457df2025e" />
+<img width="322" height="279" alt="image" src="https://github.com/user-attachments/assets/444f0766-129f-46d7-95ab-b08969ed299a" />
 
 ---
 
