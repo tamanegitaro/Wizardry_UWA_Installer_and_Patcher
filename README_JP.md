@@ -11,7 +11,7 @@
 
 どちらも英語版（`.exe`）と日本語版（`_JP.exe`）があります。動作は同じで、画面の文字だけが違います。
 
-［画像貼り付け箇所:UWA Installer のメイン画面（日本語版）］
+<img width="452" height="324" alt="image" src="https://github.com/user-attachments/assets/4226f402-fcae-4a33-9f3d-687e560c4490" />
 
 ## ⚠️ 必ずお読みください
 
@@ -38,7 +38,14 @@
 
 **Wizardry Gold** に必要な Microsoft の WinG ランタイム（`WING32.DLL`、再配布可能なもの）は配布用 ZIP の `Files\` に同梱しています。Gold のインストール時は管理者権限を求め、Windows のシステムフォルダーに入れます。1.1b 更新を使う場合は、ご自身で入手した `wgup.exe` を `Files\` に置いてください。
 
-［画像貼り付け箇所:「Wizardry のインストール」ダイアログ（日本語版）］
+<img width="377" height="246" alt="image" src="https://github.com/user-attachments/assets/f254472f-42c3-408b-8268-bd7e30fbe66c" />
+
+**Where Are We?**（Wizardry I〜V 用の自動マッピングツール）は同梱していません。配布元（<https://www.eskimo.com/~edv/lockscroll/WhereAreWe/>）から入手してください。ご自身で入れた場合は、ランチャーの設定で DOSBox-X と一緒に起動できます（[launcher/README-ja.txt](launcher/README-ja.txt)、`launcher/Examples/`）。DOSBox-X で動くゲームを追いかけるには、Where Are We? の **View → Options** で次のように設定してください。
+
+| タブ | 設定 | 値 |
+|---|---|---|
+| **Play** | Aggressively auto-switch | **オン** |
+| **DOSBox** | DOSBox memory quick-scan only (check only known memory offsets) | **オフ** |
 
 ### UWA Patch Manager
 ゲームのインストール後に `UWA_Patch_Manager_v1.0.4_JP.exe` を起動し、タブごとに「適用」「解除」「詳細」を使います。
@@ -46,9 +53,10 @@
 - **バグ修正**：Wizardry I〜III の「乱数の偏り修正（レベルアップ時の能力値低下）」など。DOS 版で長年の悩みだった、レベルアップで能力値が下がりやすい問題を直します。ほかに Wizardry I〜V の各種修正、Wizardry Gold のフルスクリーン／拡大表示
 - **表示**：CRT フィルター（I〜VII）、CGA モード（I〜V、「適用」「解除」で切り替え）
 
-［画像貼り付け箇所:UWA Patch Manager（日本語版）の「バグ修正」タブ］
+<img width="696" height="536" alt="image" src="https://github.com/user-attachments/assets/e762007b-0237-46b2-a26e-a4d14a17600c" />
 
-［画像貼り付け箇所:「表示」タブ（CRT フィルターと CGA モード）］
+<img width="696" height="536" alt="image" src="https://github.com/user-attachments/assets/94aac800-5515-4959-a689-0a88ea365ef3" />
+
 
 ゲームを遊ぶ前に、セーブファイル（`SAVE*.DSK` など）を必ずバックアップしてください。
 
