@@ -11,7 +11,7 @@ Unofficial, fan-made tools for playing **The Ultimate Wizardry Archives (UWA)** 
 
 Both tools come in an English (`.exe`) and a Japanese (`_JP.exe`) edition. The two editions behave identically; only the on-screen text differs.
 
-［画像貼り付け箇所:UWA Installer のメイン画面（英語版、UWA CDから読み込まれた元の画面）］
+<img width="904" height="647" alt="image" src="https://github.com/user-attachments/assets/aed49778-7948-48c1-90ad-bc02afd65b59" />
 
 ---
 
