@@ -112,7 +112,7 @@ The third-party *Where Are We?* automapper for Wizardry I–V is not included. I
 
 Run the Patch Manager **after** installing the games with UWA Installer. It finds your install folder (default `C:\Games\UWA`, or use **Browse**) and shows one tab per category. Each entry has **Apply**, **Remove** and **Details** buttons.
 
-<img width="696" height="536" alt="image" src="https://github.com/user-attachments/assets/62d3d58b-07e7-4fba-8949-6c14b0a03e5b" />
+<img width="696" height="536" alt="image" src="https://github.com/user-attachments/assets/26fb56c0-9456-42fe-ae3e-78d0e7b17023" />
 
 ### Bug Fix tab
 
